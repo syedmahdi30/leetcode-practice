@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": 1,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "url": "https://leetcode.com/problems/contains-duplicate/",
+  "difficulty": "Easy",
+  "patterns": [
+    "arrays-hashing"
+  ],
+  "tags": [
+    "Hashset",
+    "Hashing"
+  ],
+  "status": "completed",
+  "started": "2026-12-25",
+  "completed": "2026-12-25",
+  "minutes": 10,
+  "attempts": 3,
+  "assistance": "independent",
+  "confidence": 4,
+  "time_complexity": "O(n)",
+  "space_complexity": "O(n)",
+  "review_stage": 1,
+  "next_review": "2026-12-28",
+  "reviews": [
+    {
+      "date": "2026-12-25",
+      "result": "pass",
+      "assistance": "independent",
+      "confidence": 4,
+      "minutes": 5
+    }
+  ]
+}
